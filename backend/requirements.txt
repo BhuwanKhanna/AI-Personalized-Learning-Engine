@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-jwt-extended
+pymongo
+python-dotenv
+scikit-learn
+pandas
+numpy
+openai
+requests
+bcrypt
